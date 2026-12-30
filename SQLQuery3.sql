@@ -74,16 +74,19 @@ ORDER BY country ASC, score DESC
 SELECT country, 
 SUM(score) AS total_score  
 FROM customers
-GROUP BY country
+GROUP BY country;   
 
 SELECT country, 
 SUM(score) AS total_score,
 COUNT(id) AS total_customers
 FROM customers
-GROUP BY country
+GROUP BY country;
 
 SELECT country, 
 SUM(score) AS total_score
 FROM customers
 GROUP BY country
-HAVING SUM(score) > 800
+HAVING SUM(score) > 800;
+
+SELECT 123;
+SELECT 'Hello' AS String;
